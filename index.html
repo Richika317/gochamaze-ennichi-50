@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ごちゃまぜ縁日50</title>
+<meta name="claude:search" content="最大8人でオンライン対戦できるミニゲーム集。押し合い、早押し、記憶、クイズ、だまし合いなど50種類を、部屋番号で集まって遊び、合計点で優勝を決める。空席はCPUが埋めるので1人でも遊べる。縁日の屋台と動物のキャラクターが並ぶパーティーゲーム。">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;800;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-s="home">
+<header id="bar"><b>ごちゃまぜ縁日50</b><span id="gname"></span><span id="clock" aria-label="残り秒数"></span><button id="snd">音あり</button><button id="quit">退出</button></header>
+
+<section id="home">
+  <h1>ごちゃまぜ縁日50</h1>
+  <p class="lead">最大8人でオンライン対戦。50種類のミニゲームで合計点を競おう。</p>
+  <canvas id="hero" role="img" aria-label="縁日の屋台の前ではねる動物たち"></canvas>
+  <div class="entry">
+    <div class="who"><label for="name">名前（8文字まで）</label><input id="name" maxlength="8" autocomplete="off" placeholder="ななし"><div id="faces" role="group" aria-label="キャラクター"></div></div>
+    <div class="ways">
+      <button id="mk" class="go">部屋を作る</button>
+      <form id="join"><label for="jc">部屋番号で入る</label><div><input id="jc" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1234"><button id="jb">入る</button></div></form>
+      <button id="solo">ひとりで練習</button>
+      <p id="nst" role="status"></p><div id="rooms"></div><p id="msg" role="alert"></p>
+    </div>
+  </div>
+</section>
+
+<section id="lobby">
+  <div id="code"></div>
+  <div class="cols"><div><h2>参加者 <small id="cnt"></small></h2><ul id="plist" class="pl"></ul></div><div id="sets"></div></div>
+  <button id="start" class="go">はじめる</button><p id="waith">部屋主が始めるのを待っています</p>
+</section>
+
+<p id="note" role="status"></p>
+<main id="panel"></main>
+
+<section id="play"><div id="stage"><canvas id="cv"></canvas><div id="ui"></div></div><div id="pad"></div><p id="hint"></p></section>
+
+<section id="list"><h2 id="gh"></h2><p id="gs0"></p><div id="cats"></div><ul id="games"></ul></section>
+
+<script src="js/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/net.js"></script>
+<script src="js/games-action.js"></script>
+<script src="js/games-tap.js"></script>
+<script src="js/games-brain.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

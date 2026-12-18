@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "description": "PeerJS方式のテストにだけ使う。ゲーム本体はビルドも依存もなし",
+  "dependencies": { "peer": "^1.0.2", "peerjs": "1.5.5" }
+}
