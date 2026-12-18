@@ -2,6 +2,8 @@
 
 最大8人のオンライン対戦ミニゲーム集。ビルド不要のHTML/JavaScriptです。
 
+**遊ぶ：** https://richika317.github.io/gochamaze-ennichi-50/
+
 ## 自分のサイトに置く
 このフォルダーの中身をそのまま、HTTPSの静的サイト（GitHub Pages、Cloudflare Pages、Netlify など）に置きます。
 「部屋を作る」→「招待リンクをコピー」で友だちを呼べます。参加者のアカウントは不要です。
